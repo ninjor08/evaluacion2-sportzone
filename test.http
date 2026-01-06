@@ -1,0 +1,39 @@
+POST http://localhost:8080/api/usuarios
+Content-Type: application/json
+
+{
+  "nombre": "Juan Perez",
+  "email": "juan@mail.com",
+  "password": "1234"
+}
+
+
+
+###
+POST http://localhost:8080/api/instalaciones
+Content-Type: application/json
+
+{
+  "capacidad": 10,
+  "descripcion": "Cancha futbol"
+}
+
+
+###
+POST http://localhost:8080/api/reservas
+Content-Type: application/json
+
+{
+  "descripcion": "Reserva prueba",
+  "fecha": "2026-01-06",
+  "precio": 15.50,
+  "usuario": { "id": 1 },
+  "instalacion": { "id": 1 }
+}
+
+
+
+
+
+
+
